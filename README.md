@@ -1,34 +1,91 @@
-<h1 align="center">Hi 👋, I'm Eman Muneeb</h1>
-<h3 align="center">A passionate full stack developer from Pakistan</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muneeb912-cmd&label=Profile%20views&color=0e75b6&style=flat" alt="muneeb912-cmd" /> </p>
+<!-- Animated Typing Header -->
+<a href="https://muneeb912-cmd.github.io/Portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Eman+Muneeb;Mobile+Software+Engineer+%40+Devsinc;Android+%E2%80%A2+iOS+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Clean+Architecture+%26+Cross-Platform+Apps" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working as a Mobile Engineer with **US Clients**
-
-- 🌱 Developing and Mentaining Apps using different mobile stacks while following the best practices and clean code
-
-- 👨‍💻 All of my projects are available at [https://muneeb912-cmd.github.io/Portfolio/](https://muneeb912-cmd.github.io/Portfolio/)
-
-- 💬 Ask me about **Android (JAVA, Kotlin), React Native, iOS (Objective-C), Firebase, MERN, Java, Kotlin, Python**
-
-- 📫 How to reach me **emanmuneeb1@gmail.com**
-
-- 📄 Know about my experiences [https://muneeb912-cmd.github.io/Portfolio/](https://muneeb912-cmd.github.io/Portfolio/)
-
-- ⚡ Fun fact **I don't know how my code works but it works haha**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/muneeb prvaiz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="muneeb prvaiz" height="30" width="40" /></a>
-<a href="https://instagram.com/muneeb91232" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="muneeb91232" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@CODINGisFUN-xz2em" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="codingisfun" height="30" width="40" /></a>
+<p>
+  <strong>Mobile Software Engineer & Application Architect</strong> based in Lahore, Pakistan.<br/>
+  UET Lahore CS Alumnus • Building scalable native & cross-platform apps for US clients.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<!-- Social & Portfolio Badges -->
+<p>
+  <a href="https://muneeb912-cmd.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/eman-muneeb-363440225/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:emanmuneeb1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.youtube.com/@CODINGisFUN-xz2em">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muneeb912-cmd&show_icons=true&locale=en&layout=compact" alt="muneeb912-cmd" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muneeb912-cmd&show_icons=true&locale=en" alt="muneeb912-cmd" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muneeb912-cmd&" alt="muneeb912-cmd" /></p>
+### About Me
+
+- 🔭 **Currently:** Mobile Software Engineer at **Devsinc**, architecting and shipping production mobile apps for US clients.
+- 🧱 **Architecture:** Focused on **Clean Architecture**, **MVVM**, **Dependency Injection (Dagger Hilt)**, offline-first sync, and CI/CD release automation.
+- 🌐 **Explore My Work:** Check out my interactive 3D portfolio at **[muneeb912-cmd.github.io/Portfolio](https://muneeb912-cmd.github.io/Portfolio/)**.
+- ⚡ **Fun Fact:** *I don't always know why my code works on the first build, but when it does, I don't touch it.*
+
+---
+
+### Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[3D Developer Portfolio](https://github.com/Muneeb912-cmd/Portfolio)** | Interactive 3D cyberpunk engineering portfolio ([Live Site](https://muneeb912-cmd.github.io/Portfolio/)) | `JavaScript` `Three.js` `CSS` |
+| **[Hotel Management App](https://github.com/Muneeb912-cmd/hotel-management)** | Cross-platform hotel management application for Android & iOS | `React Native` `JavaScript` |
+| **[Inventory Management KMP](https://github.com/Muneeb912-cmd/Inventory-Management-KMP)** | Multiplatform inventory management system built with shared business logic | `Kotlin Multiplatform` |
+| **[Data Synchronizer](https://github.com/Muneeb912-cmd/Data_Synchronizer)** | Local-to-cloud data synchronization architecture for mobile apps | `Kotlin` `Android` |
+| **[NewsAPI + Dagger Hilt](https://github.com/Muneeb912-cmd/NewsAPI-DI-Dagger-Hilt)** | Clean Android app demonstrating Dependency Injection, MVVM, and REST APIs | `Kotlin` `Dagger Hilt` `MVVM` |
+| **[React Native CRUD + Redux](https://github.com/Muneeb912-cmd/React-Native-CRUD-Redux)** | Client-server CRUD mobile app with predictable Redux state management | `React Native` `Redux` |
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+**Mobile & Cross-Platform**  
+<img src="https://skillicons.dev/icons?i=kotlin,java,swift,androidstudio,flutter,dart,react&theme=dark" alt="Mobile Stack" />
+
+<br/><br/>
+
+**Backend, Web & Databases**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,cs,dotnet,python,js,html,css&theme=dark" alt="Full Stack" />
+
+<br/><br/>
+
+**Cloud, DevOps & Design**  
+<img src="https://skillicons.dev/icons?i=aws,git,github,figma,vscode&theme=dark" alt="Tools" />
+
+</div>
+
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muneeb912-cmd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneeb912-cmd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muneeb912-cmd&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=muneeb912-cmd&label=Profile%20Views&color=38BDF8&style=flat-square" alt="Profile views" />
+</div>
